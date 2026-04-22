@@ -1,0 +1,9 @@
+# build/libs 아래는 전부 무시
+build/libs/*
+build/resources/main/*.yml
+
+# 단, jar는 다시 포함
+!build/libs/*.jar
+
+# resources 아래 yml 무시
+src/main/resources/*.yml
